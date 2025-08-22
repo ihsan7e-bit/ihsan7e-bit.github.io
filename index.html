@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simon Game</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Main Menu Page -->
+  <div class="page active" id="menuPage">
+    <h1>SIMON GAME</h1>
+<button class="btn" id="playBtn">PLAY GAME</button>
+    <button class="btn btn-secondary" id="howToPlayBtn">HOW TO PLAY</button>
+    </div>
+
+  <!-- How to Play Page -->
+  <div class="page" id="howToPage">
+    <h1>HOW TO PLAY</h1>
+    <div class="instructions">
+      <h2>Game Rules</h2>
+      <p>Simon is a memory game where you need to repeat sequences of colors and sounds.</p>
+      <ul>
+        <li>Watch and remember the sequence of colors that Simon shows</li>
+        <li>Repeat the sequence by clicking the same colors in order</li>
+    <li>The sequence gets longer each round</li>
+        <li>Make a mistake and the game ends</li>
+      </ul>
+      <h3>Strict Mode</h3>
+      <p>
+        When Strict Mode is enabled, any mistake will immediately reset the game to the beginning.        
+        In normal mode, you get to try the same sequence again.
+      </p>
+    </div>
+    <button class="btn btn-secondary" id="backFromHowToBtn">BACK TO MENU</button>
+    </div>
+
+  <!-- Game Page -->
+  <div class="page" id="gamePage">
+    <div class="game-header">
+      <h2>SIMON</h2>
+      <div class="game-info">
+        <div class="score-display">
+          <span>Score: </span><span id="score">0</span>
+          </div>
+        <div class="highscore-display">
+          <span>High Score: </span><span id="highscore">0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Simon Board -->
+    <div class="simon-container">
+      <div class="simon-circle">
+        <div class="simon-btn green" id="green"></div>
+        <div class="simon-btn red" id="red"></div>
+        <div class="simon-btn yellow" id="yellow"></div>
+        <div class="simon-btn blue" id="blue"></div>
+    </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="game-controls">
+      <div class="display" id="display">--</div>
+      <div class="control-buttons">
+        <button class="control-btn" id="startBtn">START</button>
+        <button class="control-btn" id="strictBtn">STRICT: OFF</button>
+        <button class="control-btn btn-secondary" id="backBtn">MENU</button>
+      </div>
+    </div>
+   </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html> 
